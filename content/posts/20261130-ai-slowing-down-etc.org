@@ -1,0 +1,30 @@
+#+TITLE: The speed of AI's Societal Impact
+#+DATE: <2026-11-30 Mon>
+#+DESCRIPTION: The Speed of AI's Societal Impact
+
+This post is mostly a reaction to finding this [[https://ryo.lu/journal/the-race-is-not-inevitable?locale=en][post]] and Ryo's blog in general. As I was slowly digesting the post I felt myself draw in my breath reading...
+
+#+BEGIN_QUOTE
+sleep becomes recovery for work. friendship becomes a network. curiosity has to become a project before we let ourselves spend time on it.
+#+END_QUOTE
+
+Ryo expounds this and several other related thoughts like this one...
+
+#+BEGIN_QUOTE
+i don't want to become so certain about where I'm going that nothing can reach me along the way.
+#+END_QUOTE
+
+In short, and I'll only be short for now since I am still digesting this, but in short I agree with Ryo very strongly. Having been around LLM's in the workplace for I guess about two years now, I'm not really uncomfortable with the fact that they write code. Or that they write it pretty fast. I do think I am uncomfortable with how un-reasoned our adjustment to it has been. Progress in my workplace and others can in one way be summed up as:
+
+We need to remove the barriers to the LLM going fast for us.
+
+At first blush I get it, we want more shots at the customer, and more things attempted to solve problems. It passes first blush. But there's an implication in that. Overall we're saying that we want to substitute the machine, algorithm or perhaps less tactfully, the average of a bunch of reddit articles stored as matrix math, for our own ideas and wants. We want to change ourselves to be OK with what comes out.
+
+I often hear things like we should focus our effort on the eval and let the LLM move the numbers. The first quote however hints at why I think this is perhaps foolish. Ryo states "become a project before we spend time on it" and I think perhaps implicit in that is we pick our metrics and measurements before we even look at the problems.
+
+How often do you think our first metrics, our first evals are right?
+
+I'd wager it approaches zero. Often times we only find the right solutions and measures of success by deeply "playing" with the problem area for a long time. I think some of the discomfort and uncanny valley sensation we're all getting is that. I'll try to think more about this.
+
+
+#  LocalWords:  Ryo's Ryo LLM's LLM reddit eval evals
