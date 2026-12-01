@@ -1,5 +1,5 @@
 #+TITLE: Emacs Conference - Myself and Panel Questions
-#+DATE: <2026-11-29 Sun>>
+#+DATE: <2026-11-29 Sun>
 #+DESCRIPTION: Emacs 2026 Panel Contribution
 
 * Emacs Conference 2026
